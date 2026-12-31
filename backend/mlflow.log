@@ -1,0 +1,940 @@
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+WARNING: Accepting ALL hosts. This may leave the server vulnerable to DNS rebinding attacks.
+WARNING: Allowing ALL origins for CORS. This allows ANY website to access your MLflow data. This configuration is only recommended for local development.
+Registry store URI not provided. Using backend store URI.
+2026/12/31 12:00:12 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/31 12:00:12 INFO mlflow.store.db.utils: Updating database tables
+[MLflow] Security middleware enabled. Allowed hosts: *. CORS origins: *.
+2026/12/31 12:00:14 INFO mlflow.server.jobs.executor_registry: Available backends after discovery: docker, local
+2026/12/31 12:00:14 INFO mlflow.server.jobs.executor_registry: Job executor backend 'local' passed requirements check
+2026/12/31 12:00:14 INFO:     Uvicorn running on http://0.0.0.0:6001 (Press CTRL+C to quit)
+2026/12/31 12:00:14 INFO:     Started parent process [10956]
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+2026/12/31 12:00:25 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:25 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:25 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:25 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:26 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_provider" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_provider" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_provider" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in PromptModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_provider" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_options" in ResolvedProviderInfo has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+2026/12/31 12:00:32 WARNING mlflow.server.fastapi_security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:33 WARNING mlflow.server.fastapi_security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:33 WARNING mlflow.server.fastapi_security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:34 WARNING mlflow.server.fastapi_security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:35 INFO:     Started server process [10959]
+2026/12/31 12:00:35 INFO:     Waiting for application startup.
+2026/12/31 12:00:35 INFO:     Started server process [10961]
+2026/12/31 12:00:35 INFO:     Waiting for application startup.
+2026/12/31 12:00:36 INFO:     Started server process [10960]
+2026/12/31 12:00:36 INFO:     Waiting for application startup.
+2026/12/31 12:00:36 INFO:     Application startup complete.
+2026/12/31 12:00:36 INFO:     Application startup complete.
+2026/12/31 12:00:36 INFO:     Application startup complete.
+2026/12/31 12:00:37 INFO:     Started server process [10962]
+2026/12/31 12:00:37 INFO:     Waiting for application startup.
+2026/12/31 12:00:37 INFO:     Application startup complete.
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in Guidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/ubuntu/health-care-appointment-app/backend/venv/lib/python3.12/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_api" in ExpectationsGuidelines has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+2026/12/31 12:00:47 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:47 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:48 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:49 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:49 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:49 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:49 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:49 INFO mlflow.server.jobs.utils: Registered online_scoring_scheduler periodic task (runs every 1 minute)
+2026/12/31 12:00:49 INFO mlflow.server.jobs.utils: Registered trace_archival_scheduler periodic task (polls every 1 minute and no-ops when trace archival is disabled or unconfigured)
+2026/12/31 12:00:49 INFO mlflow.server.jobs.utils: Registered issue_detection_scheduler periodic task (polls every 15 minutes and no-ops when no experiment has a detection schedule)
+2026/12/31 12:00:49 INFO mlflow.server.jobs.utils: SQL trace rollup scheduler was not registered because rollups are disabled
+2026/12/31 12:00:49 WARNING mlflow.server.security: MLFLOW_SERVER_CORS_ALLOWED_ORIGINS=* is set; disabling credentialed CORS. Wildcard origins with credentials is a CORS spec violation. Set an explicit origin allowlist to enable credentialed cross-origin requests.
+2026/12/31 12:00:53 INFO:     127.0.0.1:51756 - "HEAD / HTTP/1.1" 200 OK
+2026/12/31 12:05:42 INFO:     127.0.0.1:37054 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=CityCare-Guarded-RAG-Eval HTTP/1.1" 404 Not Found
+2026/12/31 12:05:42 INFO:     127.0.0.1:37062 - "POST /api/2.0/mlflow/experiments/create HTTP/1.1" 200 OK
+2026/12/31 12:05:42 INFO:     127.0.0.1:37054 - "GET /api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:05:42 INFO:     127.0.0.1:37062 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/31 12:05:42 INFO:     127.0.0.1:37054 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:05:52 INFO:     127.0.0.1:58158 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:06:10 INFO:     152.59.198.101:50962 - "GET / HTTP/1.1" 200 OK
+2026/12/31 12:06:11 INFO:     152.59.198.101:50962 - "GET /static-files/static/js/main.8ced9ff9.js HTTP/1.1" 200 OK
+2026/12/31 12:06:11 INFO:     152.59.198.101:53213 - "GET /static-files/static/css/main.90ac848d.css HTTP/1.1" 200 OK
+2026/12/31 12:06:11 INFO:     152.59.198.101:58318 - "GET /static-files/manifest.json HTTP/1.1" 200 OK
+2026/12/31 12:06:41 INFO:     127.0.0.1:58280 - "POST /api/2.0/mlflow/runs/log-inputs HTTP/1.1" 200 OK
+2026/12/31 12:06:42 INFO:     127.0.0.1:58294 - "POST /api/2.0/mlflow/runs/set-tag HTTP/1.1" 200 OK
+2026/12/31 12:06:42 INFO:     127.0.0.1:58294 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:06:42 INFO:     127.0.0.1:58294 - "GET /api/2.0/mlflow/runs/get?run_uuid=48b2ad947c474d06b232db6fdb1c1adb&run_id=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:06:42 INFO:     127.0.0.1:58294 - "GET /api/2.0/mlflow/runs/get?run_uuid=48b2ad947c474d06b232db6fdb1c1adb&run_id=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:06:43 INFO:     127.0.0.1:58308 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:06:43 INFO:     127.0.0.1:58338 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:06:43 INFO:     127.0.0.1:58322 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58372 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58350 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58294 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58374 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58294 - "GET /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d?trace_id=tr-df9aad64581189d400d36c5e785a252d HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58374 - "GET /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6?trace_id=tr-baead33214bb160a0610ba2ef459bab6 HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58294 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-df9aad64581189d400d36c5e785a252d&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58374 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-baead33214bb160a0610ba2ef459bab6&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58360 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58374 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58374 - "GET /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e?trace_id=tr-baddcd41ff6344bda8bbe5672f7eeb1e HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     127.0.0.1:58374 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-baddcd41ff6344bda8bbe5672f7eeb1e&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     152.59.198.101:61354 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     152.59.198.101:14294 - "GET /static-files/TelemetryLogger.telemetry-worker.d0f8ea2c83c08b63528f.worker.js HTTP/1.1" 200 OK
+2026/12/31 12:06:44 INFO:     152.59.198.101:27599 - "GET /static-files/favicon.ico HTTP/1.1" 200 OK
+2026/12/31 12:06:45 INFO:     152.59.198.101:14294 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:06:45 INFO:     152.59.198.101:27599 - "GET /static-files/static/js/4205.465b46f1.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:06:45 INFO:     152.59.198.101:61354 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:06:45 INFO:     152.59.198.101:57882 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:06:45 INFO:     152.59.198.101:62933 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:06:45 INFO:     152.59.198.101:27599 - "GET /static-files/static/js/4147.15336e73.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:06:45 INFO:     152.59.198.101:14294 - "GET /static-files/static/js/1445.fb9bb96c.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:06:46 INFO:     152.59.198.101:27599 - "GET /static-files/static/css/5027.26533251.chunk.css HTTP/1.1" 200 OK
+2026/12/31 12:06:46 INFO:     152.59.198.101:14294 - "GET /static-files/static/js/7340.07b54165.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:06:46 INFO:     152.59.198.101:62933 - "GET /static-files/static/js/5027.a2b3ae75.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:06:46 INFO:     152.59.198.101:57882 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:06:46 INFO:     152.59.198.101:61354 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+2026/12/31 12:06:47 INFO:     152.59.198.101:62933 - "GET /static-files/static/media/demo-tracing-screenshot.f95794fa205aa8e6c386.png HTTP/1.1" 200 OK
+2026/12/31 12:06:52 INFO:     152.59.198.101:61557 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46562 - "POST /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46560 - "POST /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46576 - "POST /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46562 - "POST /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46576 - "POST /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46560 - "POST /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46562 - "POST /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46576 - "POST /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:00 INFO:     127.0.0.1:46560 - "POST /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46562 - "POST /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46560 - "POST /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46576 - "POST /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46562 - "POST /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46576 - "POST /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46560 - "POST /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46562 - "POST /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46576 - "POST /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:01 INFO:     127.0.0.1:46560 - "POST /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:11 INFO:     152.59.198.101:61404 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:07:13 INFO:     127.0.0.1:59712 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:07:13 INFO:     127.0.0.1:59720 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:07:13 INFO:     127.0.0.1:59720 - "GET /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6?trace_id=tr-2b65f12b79aac5d59d7170e1135e30f6 HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59720 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-2b65f12b79aac5d59d7170e1135e30f6&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59734 - "POST /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59734 - "POST /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59734 - "POST /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59734 - "POST /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59734 - "POST /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:14 INFO:     127.0.0.1:59734 - "POST /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44774 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44790 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44790 - "GET /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c?trace_id=tr-95bdb61ab37c9782b606b62948c5278c HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44790 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-95bdb61ab37c9782b606b62948c5278c&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44804 - "POST /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44804 - "POST /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44804 - "POST /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44804 - "POST /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44804 - "POST /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c/assessments HTTP/1.1" 200 OK
+2026/12/31 12:07:39 INFO:     127.0.0.1:44804 - "POST /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c/assessments HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34848 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34864 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34886 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34878 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34886 - "GET /api/3.0/mlflow/traces/tr-e4a7a62d87432809e74f4c230d57d572?trace_id=tr-e4a7a62d87432809e74f4c230d57d572 HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34878 - "GET /api/3.0/mlflow/traces/tr-5813ead6f390aa7b850a800492f19ce8?trace_id=tr-5813ead6f390aa7b850a800492f19ce8 HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34886 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-e4a7a62d87432809e74f4c230d57d572&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34878 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-5813ead6f390aa7b850a800492f19ce8&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34898 - "POST /api/3.0/mlflow/traces/tr-e4a7a62d87432809e74f4c230d57d572/assessments HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34898 - "POST /api/3.0/mlflow/traces/tr-5813ead6f390aa7b850a800492f19ce8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34906 - "POST /api/3.0/mlflow/traces/tr-e4a7a62d87432809e74f4c230d57d572/assessments HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34898 - "POST /api/3.0/mlflow/traces/tr-5813ead6f390aa7b850a800492f19ce8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34898 - "POST /api/2.0/mlflow/traces/link-to-run HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34878 - "GET /api/3.0/mlflow/traces/tr-2b65f12b79aac5d59d7170e1135e30f6?trace_id=tr-2b65f12b79aac5d59d7170e1135e30f6 HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34912 - "GET /api/3.0/mlflow/traces/tr-5813ead6f390aa7b850a800492f19ce8?trace_id=tr-5813ead6f390aa7b850a800492f19ce8 HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34934 - "GET /api/3.0/mlflow/traces/tr-baddcd41ff6344bda8bbe5672f7eeb1e?trace_id=tr-baddcd41ff6344bda8bbe5672f7eeb1e HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34928 - "GET /api/3.0/mlflow/traces/tr-95bdb61ab37c9782b606b62948c5278c?trace_id=tr-95bdb61ab37c9782b606b62948c5278c HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34946 - "GET /api/3.0/mlflow/traces/tr-baead33214bb160a0610ba2ef459bab6?trace_id=tr-baead33214bb160a0610ba2ef459bab6 HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34962 - "GET /api/3.0/mlflow/traces/tr-e4a7a62d87432809e74f4c230d57d572?trace_id=tr-e4a7a62d87432809e74f4c230d57d572 HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34886 - "GET /api/3.0/mlflow/traces/tr-df9aad64581189d400d36c5e785a252d?trace_id=tr-df9aad64581189d400d36c5e785a252d HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34962 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-baddcd41ff6344bda8bbe5672f7eeb1e&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34878 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-2b65f12b79aac5d59d7170e1135e30f6&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34928 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-baead33214bb160a0610ba2ef459bab6&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34886 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-95bdb61ab37c9782b606b62948c5278c&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34934 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-e4a7a62d87432809e74f4c230d57d572&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34946 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-5813ead6f390aa7b850a800492f19ce8&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34912 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-df9aad64581189d400d36c5e785a252d&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34934 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34934 - "GET /api/2.0/mlflow/runs/get?run_uuid=48b2ad947c474d06b232db6fdb1c1adb&run_id=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34934 - "POST /api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:08:14 INFO:     127.0.0.1:34934 - "GET /api/2.0/mlflow/runs/get?run_uuid=48b2ad947c474d06b232db6fdb1c1adb&run_id=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:08:15 INFO:     127.0.0.1:34934 - "GET /api/2.0/mlflow/runs/get?run_uuid=48b2ad947c474d06b232db6fdb1c1adb&run_id=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:08:15 INFO:     127.0.0.1:34934 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+2026/12/31 12:09:06 INFO:     152.59.198.101:50876 - "GET /ajax-api/2.0/mlflow/experiments/search?max_results=5&order_by=last_update_time+DESC HTTP/1.1" 200 OK
+2026/12/31 12:09:06 INFO:     152.59.198.101:51464 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:09:34 INFO:     152.59.198.101:53834 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:09:35 INFO:     152.59.198.101:53834 - "GET /static-files/static/js/9861.2d6b3bae.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:35 INFO:     152.59.198.101:51299 - "GET /static-files/static/css/5700.32a8c941.chunk.css HTTP/1.1" 200 OK
+2026/12/31 12:09:35 INFO:     152.59.198.101:58251 - "GET /static-files/static/js/353.df7e2039.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:35 INFO:     152.59.198.101:50399 - "GET /static-files/static/js/6507.352ad2e0.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:35 INFO:     152.59.198.101:53052 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:09:36 INFO:     152.59.198.101:60221 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:09:36 INFO:     152.59.198.101:51299 - "GET /static-files/static/js/813.a3a941a7.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:36 INFO:     152.59.198.101:53052 - "GET /static-files/static/js/1616.1ed75e89.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:36 INFO:     152.59.198.101:50399 - "GET /static-files/static/js/5700.4aab6fa3.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:58251 - "GET /static-files/static/js/7877.694352b2.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:50399 - "GET /static-files/static/js/4899.ad66a41a.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:51299 - "GET /static-files/static/js/5105.aa689ce4.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:60221 - "GET /static-files/static/js/9067.f7108368.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:53052 - "GET /static-files/static/js/3198.bb9ac57b.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:53834 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:58251 - "GET /static-files/static/js/700.4cbcbe5c.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:60221 - "GET /static-files/static/js/8209.dcb2af16.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:51299 - "GET /static-files/static/js/9848.cc711c69.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:53052 - "GET /static-files/static/js/4536.209726f5.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:38 INFO:     152.59.198.101:53834 - "GET /static-files/static/js/9360.a60f6add.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:39 INFO:     152.59.198.101:50399 - "GET /static-files/static/js/9806.188f147b.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:39 INFO:     152.59.198.101:58251 - "GET /static-files/static/js/7182.34c2f49c.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:39 INFO:     152.59.198.101:51299 - "GET /static-files/static/js/6444.d37fe452.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:39 INFO:     152.59.198.101:53052 - "GET /static-files/static/js/8174.e5088a45.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:39 INFO:     152.59.198.101:60221 - "GET /static-files/static/js/9799.fbb9a9ae.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:58251 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:51299 - "POST /ajax-api/3.0/mlflow/issues/search HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:53052 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:53834 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:50399 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:60221 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:09:42 INFO:     152.59.198.101:50399 - "GET /ajax-api/3.0/mlflow/scorers/list?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:09:45 INFO:     152.59.198.101:50399 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:10:13 INFO:     152.59.198.101:40769 - "GET /static-files/static/js/4935.e53f0c90.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:13 INFO:     152.59.198.101:64699 - "GET /static-files/static/js/9538.21a6ee4a.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:14 INFO:     152.59.198.101:64699 - "GET /static-files/static/js/306.6d2d29a3.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:14 INFO:     152.59.198.101:64076 - "GET /static-files/static/js/6306.67db0152.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:14 INFO:     152.59.198.101:40769 - "GET /static-files/static/js/7406.1c3e309a.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:58500 - "GET /static-files/static/js/6895.48f7da70.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:51404 - "GET /static-files/static/js/977.276de0ed.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:40893 - "GET /static-files/static/js/7455.5cd6fd0c.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:40769 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:64076 - "GET /static-files/static/js/90.b0161a51.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:64699 - "GET /static-files/static/js/8359.685abf9e.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:58500 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:40893 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:64076 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:64699 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:15 INFO:     152.59.198.101:40769 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:51404 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:58500 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:40893 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:64076 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:40769 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:64699 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:51404 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:16 INFO:     152.59.198.101:58500 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:17 INFO:     152.59.198.101:40893 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:17 INFO:     152.59.198.101:64076 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:17 INFO:     152.59.198.101:40769 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:26 INFO:     152.59.198.101:54813 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:10:26 INFO:     152.59.198.101:50560 - "POST /ajax-api/3.0/mlflow/issues/search HTTP/1.1" 200 OK
+2026/12/31 12:10:26 INFO:     152.59.198.101:65282 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:26 INFO:     152.59.198.101:5562 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:26 INFO:     152.59.198.101:51289 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:26 INFO:     152.59.198.101:27777 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:61824 - "GET /static-files/static/css/9623.f8d07d38.chunk.css HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:56533 - "GET /static-files/static/js/8503.9d34794c.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:50593 - "GET /static-files/static/js/4863.c17ad67f.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:51115 - "GET /static-files/static/js/1718.726705e8.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:45361 - "GET /static-files/static/js/9867.125db613.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:54469 - "GET /static-files/static/js/7925.9c3defad.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:50593 - "GET /static-files/static/js/9603.e573d11e.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:61824 - "GET /static-files/static/js/9958.20ee92bd.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:51115 - "GET /static-files/static/js/2498.c76c3c4c.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:33 INFO:     152.59.198.101:54469 - "GET /static-files/static/js/8253.58b3ba09.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:34 INFO:     152.59.198.101:56533 - "GET /static-files/static/js/9623.7b02a9b2.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:34 INFO:     152.59.198.101:51115 - "GET /static-files/static/js/6849.69cd46f7.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:35 INFO:     152.59.198.101:56533 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:38 INFO:     152.59.198.101:56533 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:40 INFO:     152.59.198.101:56533 - "GET /static-files/static/js/5127.41b4a81e.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:40 INFO:     152.59.198.101:64588 - "GET /static-files/static/js/1999.60e01791.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:40 INFO:     152.59.198.101:57666 - "GET /static-files/static/js/5736.cc541b63.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:42 INFO:     152.59.198.101:57666 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:10:42 INFO:     152.59.198.101:64588 - "GET /static-files/static/js/9766.0cc65bea.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:42 INFO:     152.59.198.101:56533 - "GET /static-files/static/js/5823.c506686d.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:42 INFO:     152.59.198.101:57666 - "GET /static-files/static/js/4818.84771aae.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:43 INFO:     152.59.198.101:56878 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:10:43 INFO:     152.59.198.101:53294 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:10:43 INFO:     152.59.198.101:50297 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:10:43 INFO:     152.59.198.101:56533 - "GET /static-files/static/js/616.2db9a6c2.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:10:44 INFO:     152.59.198.101:50297 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:10:44 INFO:     152.59.198.101:56533 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:10:44 INFO:     152.59.198.101:53294 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:10:45 INFO:     152.59.198.101:50297 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:11:39 INFO:     152.59.198.101:50924 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:12:28 INFO:     152.59.198.101:36835 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:12:28 INFO:     152.59.198.101:59788 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:13:02 INFO:     152.59.198.101:61016 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:13:02 INFO:     152.59.198.101:61560 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:13:44 INFO:     152.59.198.101:56839 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:13:45 INFO:     152.59.198.101:51389 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:13:49 INFO:     152.59.198.101:51389 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:13:49 INFO:     152.59.198.101:56839 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:14:05 INFO:     152.59.198.101:64111 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:14:05 INFO:     152.59.198.101:53384 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:14:16 INFO:     152.59.198.101:55941 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:14:16 INFO:     152.59.198.101:54002 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:23 INFO:     152.59.198.101:51336 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:15:23 INFO:     152.59.198.101:49989 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:28 INFO:     152.59.198.101:63675 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:28 INFO:     152.59.198.101:63465 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:15:32 INFO:     152.59.198.101:63675 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:32 INFO:     152.59.198.101:63465 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:15:45 INFO:     152.59.198.101:18696 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:15:45 INFO:     152.59.198.101:14401 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:54 INFO:     152.59.198.101:50199 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:15:55 INFO:     152.59.198.101:54835 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:57 INFO:     152.59.198.101:50199 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:15:57 INFO:     152.59.198.101:54835 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:25:45 INFO:     152.59.198.101:56403 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:25:45 INFO:     152.59.198.101:53945 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:26:06 INFO:     152.59.198.101:55730 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:26:07 INFO:     152.59.198.101:64385 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:26:16 INFO:     127.0.0.1:46140 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=CityCare-Guarded-RAG-Eval HTTP/1.1" 200 OK
+2026/12/31 12:26:16 INFO:     127.0.0.1:46146 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/31 12:26:16 INFO:     127.0.0.1:46140 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:26:26 INFO:     127.0.0.1:49412 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:27:15 INFO:     127.0.0.1:59868 - "POST /api/2.0/mlflow/runs/log-inputs HTTP/1.1" 200 OK
+2026/12/31 12:27:15 INFO:     127.0.0.1:59872 - "POST /api/2.0/mlflow/runs/set-tag HTTP/1.1" 200 OK
+2026/12/31 12:27:15 INFO:     127.0.0.1:59872 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:27:15 INFO:     127.0.0.1:59872 - "GET /api/2.0/mlflow/runs/get?run_uuid=7762e07d438a4f32b62802c26c4c7d36&run_id=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:27:15 INFO:     127.0.0.1:59872 - "GET /api/2.0/mlflow/runs/get?run_uuid=7762e07d438a4f32b62802c26c4c7d36&run_id=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59878 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59902 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59894 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59916 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59928 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59926 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59872 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59872 - "GET /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef?trace_id=tr-da2404615ac09209c544f4a4908de7ef HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59936 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59938 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59936 - "GET /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714?trace_id=tr-0dc905b32b47c702d901fbf1dc744714 HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59938 - "GET /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825?trace_id=tr-d3adfb7c0e40783de2bc7d2b63f91825 HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59872 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-da2404615ac09209c544f4a4908de7ef&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59936 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-0dc905b32b47c702d901fbf1dc744714&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:27:17 INFO:     127.0.0.1:59938 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-d3adfb7c0e40783de2bc7d2b63f91825&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43364 - "POST /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43352 - "POST /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43380 - "POST /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43380 - "POST /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43352 - "POST /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43364 - "POST /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43380 - "POST /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43352 - "POST /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43364 - "POST /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43380 - "POST /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43364 - "POST /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43352 - "POST /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43380 - "POST /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43364 - "POST /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43352 - "POST /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43380 - "POST /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43364 - "POST /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825/assessments HTTP/1.1" 200 OK
+2026/12/31 12:27:34 INFO:     127.0.0.1:43352 - "POST /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57142 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57148 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57148 - "GET /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00?trace_id=tr-6b37925d21331f338f3282e1d19c7d00 HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57148 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-6b37925d21331f338f3282e1d19c7d00&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57162 - "POST /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57162 - "POST /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57162 - "POST /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57162 - "POST /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57162 - "POST /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:02 INFO:     127.0.0.1:57162 - "POST /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51234 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51222 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51250 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51266 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51284 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51276 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51284 - "GET /api/3.0/mlflow/traces/tr-a3509360c9092fb8d17df13e7b5071b1?trace_id=tr-a3509360c9092fb8d17df13e7b5071b1 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51266 - "GET /api/3.0/mlflow/traces/tr-a0ceb857b4b0023850a6e4f62eb2ff00?trace_id=tr-a0ceb857b4b0023850a6e4f62eb2ff00 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51276 - "GET /api/3.0/mlflow/traces/tr-2520ad4dbf22fd6e8470469456960524?trace_id=tr-2520ad4dbf22fd6e8470469456960524 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51266 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-a0ceb857b4b0023850a6e4f62eb2ff00&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51284 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-a3509360c9092fb8d17df13e7b5071b1&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51276 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-2520ad4dbf22fd6e8470469456960524&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51298 - "POST /api/3.0/mlflow/traces/tr-a0ceb857b4b0023850a6e4f62eb2ff00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51290 - "POST /api/3.0/mlflow/traces/tr-a3509360c9092fb8d17df13e7b5071b1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51298 - "POST /api/3.0/mlflow/traces/tr-a0ceb857b4b0023850a6e4f62eb2ff00/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51300 - "POST /api/3.0/mlflow/traces/tr-2520ad4dbf22fd6e8470469456960524/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51290 - "POST /api/3.0/mlflow/traces/tr-a3509360c9092fb8d17df13e7b5071b1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51300 - "POST /api/3.0/mlflow/traces/tr-2520ad4dbf22fd6e8470469456960524/assessments HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51300 - "POST /api/2.0/mlflow/traces/link-to-run HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51276 - "GET /api/3.0/mlflow/traces/tr-2520ad4dbf22fd6e8470469456960524?trace_id=tr-2520ad4dbf22fd6e8470469456960524 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51266 - "GET /api/3.0/mlflow/traces/tr-a0ceb857b4b0023850a6e4f62eb2ff00?trace_id=tr-a0ceb857b4b0023850a6e4f62eb2ff00 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51284 - "GET /api/3.0/mlflow/traces/tr-a3509360c9092fb8d17df13e7b5071b1?trace_id=tr-a3509360c9092fb8d17df13e7b5071b1 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51332 - "GET /api/3.0/mlflow/traces/tr-0dc905b32b47c702d901fbf1dc744714?trace_id=tr-0dc905b32b47c702d901fbf1dc744714 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51318 - "GET /api/3.0/mlflow/traces/tr-d3adfb7c0e40783de2bc7d2b63f91825?trace_id=tr-d3adfb7c0e40783de2bc7d2b63f91825 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51314 - "GET /api/3.0/mlflow/traces/tr-da2404615ac09209c544f4a4908de7ef?trace_id=tr-da2404615ac09209c544f4a4908de7ef HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51348 - "GET /api/3.0/mlflow/traces/tr-6b37925d21331f338f3282e1d19c7d00?trace_id=tr-6b37925d21331f338f3282e1d19c7d00 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51276 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-2520ad4dbf22fd6e8470469456960524&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51332 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-a3509360c9092fb8d17df13e7b5071b1&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51348 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-6b37925d21331f338f3282e1d19c7d00&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51266 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-a0ceb857b4b0023850a6e4f62eb2ff00&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51284 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-0dc905b32b47c702d901fbf1dc744714&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51314 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-da2404615ac09209c544f4a4908de7ef&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51318 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-d3adfb7c0e40783de2bc7d2b63f91825&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51318 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51318 - "GET /api/2.0/mlflow/runs/get?run_uuid=7762e07d438a4f32b62802c26c4c7d36&run_id=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:28:47 INFO:     127.0.0.1:51318 - "POST /api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:28:48 INFO:     127.0.0.1:51318 - "GET /api/2.0/mlflow/runs/get?run_uuid=7762e07d438a4f32b62802c26c4c7d36&run_id=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:28:48 INFO:     127.0.0.1:51318 - "GET /api/2.0/mlflow/runs/get?run_uuid=7762e07d438a4f32b62802c26c4c7d36&run_id=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:28:48 INFO:     127.0.0.1:51318 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+2026/12/31 12:29:42 INFO:     152.59.198.101:52876 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:29:42 INFO:     152.59.198.101:63562 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:29:43 INFO:     152.59.198.101:63562 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/31 12:29:44 INFO:     152.59.198.101:52876 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:29:44 INFO:     152.59.198.101:63562 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:29:44 INFO:     152.59.198.101:54427 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:29:44 INFO:     152.59.198.101:52876 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:63562 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:52980 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:45268 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:59559 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:52980 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:59559 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:45268 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:29:45 INFO:     152.59.198.101:63562 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=48b2ad947c474d06b232db6fdb1c1adb HTTP/1.1" 200 OK
+2026/12/31 12:29:46 INFO:     152.59.198.101:52876 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:29:46 INFO:     152.59.198.101:54427 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:29:46 INFO:     152.59.198.101:52980 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:29:48 INFO:     152.59.198.101:52980 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:29:54 INFO:     152.59.198.101:60691 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:29:55 INFO:     152.59.198.101:60691 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:29:55 INFO:     152.59.198.101:59865 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:29:55 INFO:     152.59.198.101:51211 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:29:55 INFO:     152.59.198.101:52774 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:29:55 INFO:     152.59.198.101:49225 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:29:56 INFO:     152.59.198.101:51211 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:30:11 INFO:     152.59.198.101:61313 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:30:11 INFO:     152.59.198.101:61125 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:30:11 INFO:     152.59.198.101:65453 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:30:11 INFO:     152.59.198.101:57245 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=7762e07d438a4f32b62802c26c4c7d36 HTTP/1.1" 200 OK
+2026/12/31 12:30:14 INFO:     152.59.198.101:57245 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:34:57 INFO:     127.0.0.1:46462 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=CityCare-Guarded-RAG-Eval HTTP/1.1" 200 OK
+2026/12/31 12:34:57 INFO:     127.0.0.1:46464 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/31 12:34:57 INFO:     127.0.0.1:46462 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:35:07 INFO:     127.0.0.1:59120 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:35:28 INFO:     127.0.0.1:57912 - "POST /api/2.0/mlflow/runs/log-inputs HTTP/1.1" 200 OK
+2026/12/31 12:35:28 INFO:     127.0.0.1:57918 - "POST /api/2.0/mlflow/runs/set-tag HTTP/1.1" 200 OK
+2026/12/31 12:35:28 INFO:     127.0.0.1:57918 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:35:28 INFO:     127.0.0.1:57918 - "GET /api/2.0/mlflow/runs/get?run_uuid=033646e159ca4996bdcb81d5d3e767d8&run_id=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:35:28 INFO:     127.0.0.1:57918 - "GET /api/2.0/mlflow/runs/get?run_uuid=033646e159ca4996bdcb81d5d3e767d8&run_id=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:36:00 INFO:     127.0.0.1:41740 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:36:00 INFO:     127.0.0.1:41756 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:36:00 INFO:     127.0.0.1:41762 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:36:00 INFO:     127.0.0.1:41762 - "GET /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9?trace_id=tr-ca37d2f2188ed2d487c20a724a5238b9 HTTP/1.1" 200 OK
+2026/12/31 12:36:00 INFO:     127.0.0.1:41762 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-ca37d2f2188ed2d487c20a724a5238b9&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:36:02 INFO:     127.0.0.1:41766 - "POST /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9/assessments HTTP/1.1" 200 OK
+2026/12/31 12:36:02 INFO:     127.0.0.1:41766 - "POST /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9/assessments HTTP/1.1" 200 OK
+2026/12/31 12:36:02 INFO:     127.0.0.1:41766 - "POST /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9/assessments HTTP/1.1" 200 OK
+2026/12/31 12:36:02 INFO:     127.0.0.1:41766 - "POST /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9/assessments HTTP/1.1" 200 OK
+2026/12/31 12:36:02 INFO:     127.0.0.1:41766 - "POST /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9/assessments HTTP/1.1" 200 OK
+2026/12/31 12:36:02 INFO:     127.0.0.1:41766 - "POST /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9/assessments HTTP/1.1" 200 OK
+2026/12/31 12:36:49 INFO:     152.59.198.101:50696 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:36:49 INFO:     152.59.198.101:64773 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:37:01 INFO:     152.59.198.101:58231 - "GET /static-files/static/js/188.a8c6dfd3.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:37:01 INFO:     152.59.198.101:45366 - "GET /static-files/static/js/4532.1dcc31ac.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:37:02 INFO:     152.59.198.101:45366 - "POST /ajax-api/3.0/mlflow/datasets/search HTTP/1.1" 200 OK
+2026/12/31 12:37:03 INFO:     152.59.198.101:58231 - "GET /static-files/static/media/eval-datasets-empty.16c4b3426c8a8c4a9defc41bfb653504.svg HTTP/1.1" 200 OK
+2026/12/31 12:37:03 INFO:     152.59.198.101:45366 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:37:09 INFO:     152.59.198.101:61842 - "GET /static-files/static/js/1750.d55d74d9.chunk.js HTTP/1.1" 200 OK
+2026/12/31 12:37:09 INFO:     152.59.198.101:61842 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:37:09 INFO:     152.59.198.101:62609 - "GET /ajax-api/3.0/mlflow/scorers/list?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:37:13 INFO:     152.59.198.101:62609 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:37:14 INFO:     152.59.198.101:62609 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:37:23 INFO:     152.59.198.101:63371 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:38:00 INFO:     127.0.0.1:44816 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:38:00 INFO:     127.0.0.1:44822 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:38:00 INFO:     127.0.0.1:44822 - "GET /api/3.0/mlflow/traces/tr-6d1e7661b8c58101a393350772cc30a7?trace_id=tr-6d1e7661b8c58101a393350772cc30a7 HTTP/1.1" 200 OK
+2026/12/31 12:38:00 INFO:     127.0.0.1:44822 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-6d1e7661b8c58101a393350772cc30a7&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:38:00 INFO:     127.0.0.1:44828 - "POST /api/3.0/mlflow/traces/tr-6d1e7661b8c58101a393350772cc30a7/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:00 INFO:     127.0.0.1:44828 - "POST /api/3.0/mlflow/traces/tr-6d1e7661b8c58101a393350772cc30a7/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:24 INFO:     152.59.198.101:60321 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47090 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47104 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47104 - "GET /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4?trace_id=tr-04aa4b32f3ff885ba78bbb7d65425bb4 HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47104 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-04aa4b32f3ff885ba78bbb7d65425bb4&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47120 - "POST /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47120 - "POST /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47120 - "POST /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47120 - "POST /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47120 - "POST /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4/assessments HTTP/1.1" 200 OK
+2026/12/31 12:38:37 INFO:     127.0.0.1:47120 - "POST /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:09 INFO:     152.59.198.101:62184 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/31 12:39:10 INFO:     152.59.198.101:45395 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:39:10 INFO:     152.59.198.101:62184 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:39:11 INFO:     152.59.198.101:45395 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:11 INFO:     152.59.198.101:54805 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:39:11 INFO:     152.59.198.101:60391 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:39:11 INFO:     152.59.198.101:62184 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:39:11 INFO:     152.59.198.101:9902 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:11 INFO:     152.59.198.101:56559 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     152.59.198.101:62184 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37454 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37460 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094?trace_id=tr-090f13842ffb26116f6aac2093a5a094 HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-090f13842ffb26116f6aac2093a5a094&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37454 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:12 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539?trace_id=tr-e227dfae1a96d1fc073d0f8d9e2b6539 HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-e227dfae1a96d1fc073d0f8d9e2b6539&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37454 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94?trace_id=tr-8b9084c87a6366a501cd22e4a170af94 HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-8b9084c87a6366a501cd22e4a170af94&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37454 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1?trace_id=tr-4cfe74d53db5d5c0916b618258b72fa1 HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-4cfe74d53db5d5c0916b618258b72fa1&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:13 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37474 - "POST /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1/assessments HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37474 - "POST /api/2.0/mlflow/traces/link-to-run HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-ca37d2f2188ed2d487c20a724a5238b9?trace_id=tr-ca37d2f2188ed2d487c20a724a5238b9 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-ca37d2f2188ed2d487c20a724a5238b9&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-6d1e7661b8c58101a393350772cc30a7?trace_id=tr-6d1e7661b8c58101a393350772cc30a7 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-6d1e7661b8c58101a393350772cc30a7&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-04aa4b32f3ff885ba78bbb7d65425bb4?trace_id=tr-04aa4b32f3ff885ba78bbb7d65425bb4 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-04aa4b32f3ff885ba78bbb7d65425bb4&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-090f13842ffb26116f6aac2093a5a094?trace_id=tr-090f13842ffb26116f6aac2093a5a094 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-090f13842ffb26116f6aac2093a5a094&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-e227dfae1a96d1fc073d0f8d9e2b6539?trace_id=tr-e227dfae1a96d1fc073d0f8d9e2b6539 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-e227dfae1a96d1fc073d0f8d9e2b6539&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-8b9084c87a6366a501cd22e4a170af94?trace_id=tr-8b9084c87a6366a501cd22e4a170af94 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-8b9084c87a6366a501cd22e4a170af94&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/tr-4cfe74d53db5d5c0916b618258b72fa1?trace_id=tr-4cfe74d53db5d5c0916b618258b72fa1 HTTP/1.1" 200 OK
+2026/12/31 12:39:14 INFO:     127.0.0.1:37460 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-4cfe74d53db5d5c0916b618258b72fa1&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:39:15 INFO:     127.0.0.1:37460 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:39:15 INFO:     127.0.0.1:37460 - "GET /api/2.0/mlflow/runs/get?run_uuid=033646e159ca4996bdcb81d5d3e767d8&run_id=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:39:15 INFO:     127.0.0.1:37460 - "POST /api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:39:15 INFO:     127.0.0.1:37460 - "GET /api/2.0/mlflow/runs/get?run_uuid=033646e159ca4996bdcb81d5d3e767d8&run_id=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:39:15 INFO:     127.0.0.1:37460 - "GET /api/2.0/mlflow/runs/get?run_uuid=033646e159ca4996bdcb81d5d3e767d8&run_id=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:39:15 INFO:     127.0.0.1:37460 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
+2026/12/31 12:39:19 INFO:     152.59.198.101:58608 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:20 INFO:     152.59.198.101:58608 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/31 12:39:20 INFO:     152.59.198.101:58608 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:39:20 INFO:     152.59.198.101:63738 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:39:21 INFO:     152.59.198.101:58608 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:39:21 INFO:     152.59.198.101:56439 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:39:21 INFO:     152.59.198.101:58253 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:39:21 INFO:     152.59.198.101:51157 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:39:21 INFO:     152.59.198.101:63738 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:22 INFO:     152.59.198.101:62516 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:22 INFO:     152.59.198.101:58608 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:25 INFO:     152.59.198.101:58608 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:39:26 INFO:     152.59.198.101:58608 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:39:26 INFO:     152.59.198.101:51157 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:39:26 INFO:     152.59.198.101:58253 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:39:26 INFO:     152.59.198.101:62516 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:39:26 INFO:     152.59.198.101:63738 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:39:26 INFO:     152.59.198.101:56439 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:39:51 INFO:     152.59.198.101:54501 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:39:52 INFO:     152.59.198.101:54690 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:39:52 INFO:     152.59.198.101:54501 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:40:08 INFO:     152.59.198.101:45261 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:40:08 INFO:     152.59.198.101:58360 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:40:09 INFO:     152.59.198.101:58360 - "POST /ajax-api/3.0/mlflow/traces/metrics HTTP/1.1" 200 OK
+2026/12/31 12:40:09 INFO:     152.59.198.101:52876 - "POST /ajax-api/3.0/mlflow/issues/search HTTP/1.1" 200 OK
+2026/12/31 12:40:09 INFO:     152.59.198.101:45261 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:40:10 INFO:     152.59.198.101:53095 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:40:10 INFO:     152.59.198.101:53106 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:40:10 INFO:     152.59.198.101:14378 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:40:10 INFO:     152.59.198.101:45261 - "GET /ajax-api/3.0/mlflow/scorers/list?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:40:21 INFO:     152.59.198.101:61259 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:43:18 INFO:     152.59.198.101:63933 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:43:18 INFO:     152.59.198.101:36453 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:43:21 INFO:     152.59.198.101:36453 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:43:23 INFO:     152.59.198.101:55195 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:43:23 INFO:     152.59.198.101:63933 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:43:23 INFO:     152.59.198.101:36453 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:43:24 INFO:     152.59.198.101:65284 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:43:24 INFO:     152.59.198.101:57137 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:43:42 INFO:     152.59.198.101:51265 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:43:42 INFO:     152.59.198.101:57918 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:43:43 INFO:     152.59.198.101:57918 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:43:43 INFO:     152.59.198.101:51265 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:43:50 INFO:     152.59.198.101:60363 - "POST /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:44:54 INFO:     152.59.198.101:57906 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:44:54 INFO:     152.59.198.101:53213 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:45:58 INFO:     152.59.198.101:50730 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:45:58 INFO:     152.59.198.101:62408 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:45:59 INFO:     152.59.198.101:62408 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/31 12:46:00 INFO:     152.59.198.101:50730 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:46:00 INFO:     152.59.198.101:62408 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:46:00 INFO:     152.59.198.101:62062 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:46:00 INFO:     152.59.198.101:50730 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:62408 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:59981 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:59202 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:58437 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:59981 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:58437 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:62408 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:59202 - "GET /ajax-api/2.0/mlflow/artifacts/list?run_uuid=033646e159ca4996bdcb81d5d3e767d8 HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:62062 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:46:01 INFO:     152.59.198.101:50730 - "POST /ajax-api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:46:02 INFO:     152.59.198.101:59981 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/31 12:46:04 INFO:     152.59.198.101:59981 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:11 INFO:     152.59.198.101:61202 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/31 12:46:11 INFO:     152.59.198.101:61202 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:46:12 INFO:     152.59.198.101:55028 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:46:12 INFO:     152.59.198.101:61202 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:46:12 INFO:     152.59.198.101:57381 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:12 INFO:     152.59.198.101:55028 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:46:12 INFO:     152.59.198.101:56615 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:46:12 INFO:     152.59.198.101:32001 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:46:12 INFO:     152.59.198.101:55281 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:13 INFO:     152.59.198.101:61202 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:22 INFO:     152.59.198.101:61881 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:25 INFO:     152.59.198.101:61881 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:27 INFO:     152.59.198.101:61881 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:41 INFO:     152.59.198.101:5514 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:46:49 INFO:     127.0.0.1:42758 - "GET /api/2.0/mlflow/experiments/get-by-name?experiment_name=CityCare-Guarded-RAG-Eval HTTP/1.1" 200 OK
+2026/12/31 12:46:49 INFO:     127.0.0.1:42770 - "POST /api/2.0/mlflow/runs/create HTTP/1.1" 200 OK
+2026/12/31 12:46:49 INFO:     127.0.0.1:42758 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:47:00 INFO:     127.0.0.1:48038 - "GET /api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:47:14 INFO:     152.59.198.101:61434 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:47:18 INFO:     152.59.198.101:61434 - "GET / HTTP/1.1" 304 Not Modified
+2026/12/31 12:47:19 INFO:     152.59.198.101:61434 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/31 12:47:19 INFO:     152.59.198.101:64743 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/31 12:47:20 INFO:     152.59.198.101:61434 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/31 12:47:20 INFO:     152.59.198.101:64743 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:47:20 INFO:     152.59.198.101:52387 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/31 12:47:20 INFO:     152.59.198.101:63014 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/31 12:47:20 INFO:     152.59.198.101:57649 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/31 12:47:21 INFO:     152.59.198.101:54108 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:47:21 INFO:     152.59.198.101:61434 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/31 12:47:48 INFO:     127.0.0.1:40080 - "POST /api/2.0/mlflow/runs/log-inputs HTTP/1.1" 200 OK
+2026/12/31 12:47:48 INFO:     127.0.0.1:40084 - "POST /api/2.0/mlflow/runs/set-tag HTTP/1.1" 200 OK
+2026/12/31 12:47:48 INFO:     127.0.0.1:40084 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:47:48 INFO:     127.0.0.1:40084 - "GET /api/2.0/mlflow/runs/get?run_uuid=6c486501c14d4da3bf09c2f419569ca9&run_id=6c486501c14d4da3bf09c2f419569ca9 HTTP/1.1" 200 OK
+2026/12/31 12:47:48 INFO:     127.0.0.1:40084 - "GET /api/2.0/mlflow/runs/get?run_uuid=6c486501c14d4da3bf09c2f419569ca9&run_id=6c486501c14d4da3bf09c2f419569ca9 HTTP/1.1" 200 OK
+2026/12/31 12:48:20 INFO:     127.0.0.1:43562 - "GET /version HTTP/1.1" 200 OK
+2026/12/31 12:48:20 INFO:     127.0.0.1:43578 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:48:20 INFO:     127.0.0.1:43592 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:48:20 INFO:     127.0.0.1:43592 - "GET /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29?trace_id=tr-47853745fdc1521647ec3236c9f17b29 HTTP/1.1" 200 OK
+2026/12/31 12:48:20 INFO:     127.0.0.1:43592 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-47853745fdc1521647ec3236c9f17b29&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:48:22 INFO:     127.0.0.1:43600 - "POST /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:22 INFO:     127.0.0.1:43600 - "POST /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:22 INFO:     127.0.0.1:43600 - "POST /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:22 INFO:     127.0.0.1:43600 - "POST /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:22 INFO:     127.0.0.1:43600 - "POST /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:22 INFO:     127.0.0.1:43600 - "POST /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37432 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37448 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37448 - "GET /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63?trace_id=tr-75fbd77639a4789d0f3f107503c0dd63 HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37448 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-75fbd77639a4789d0f3f107503c0dd63&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37452 - "POST /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37452 - "POST /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37452 - "POST /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37452 - "POST /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:45 INFO:     127.0.0.1:37452 - "POST /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63/assessments HTTP/1.1" 200 OK
+2026/12/31 12:48:46 INFO:     127.0.0.1:37452 - "POST /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:21 INFO:     127.0.0.1:35386 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35400 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35400 - "GET /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e?trace_id=tr-93ebb5e98371e972b3af074865c89a3e HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35400 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-93ebb5e98371e972b3af074865c89a3e&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35410 - "POST /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35410 - "POST /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35410 - "POST /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35410 - "POST /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35410 - "POST /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:22 INFO:     127.0.0.1:35410 - "POST /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46048 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8?trace_id=tr-dd9bc8b8687a62dae901ced4752edee8 HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-dd9bc8b8687a62dae901ced4752edee8&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46048 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70?trace_id=tr-13895ec5d224067660d46dd28f126d70 HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-13895ec5d224067660d46dd28f126d70&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46048 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:57 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b?trace_id=tr-b48f82185c2ed2cb850646dfc2668f9b HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-b48f82185c2ed2cb850646dfc2668f9b&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46048 - "POST /v1/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46060 - "POST /api/3.0/mlflow/traces HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608?trace_id=tr-c2a06e608f685c63ed98c39ff73f2608 HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-c2a06e608f685c63ed98c39ff73f2608&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608/assessments HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46064 - "POST /api/2.0/mlflow/traces/link-to-run HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-47853745fdc1521647ec3236c9f17b29?trace_id=tr-47853745fdc1521647ec3236c9f17b29 HTTP/1.1" 200 OK
+2026/12/31 12:49:58 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-47853745fdc1521647ec3236c9f17b29&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-75fbd77639a4789d0f3f107503c0dd63?trace_id=tr-75fbd77639a4789d0f3f107503c0dd63 HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-75fbd77639a4789d0f3f107503c0dd63&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-93ebb5e98371e972b3af074865c89a3e?trace_id=tr-93ebb5e98371e972b3af074865c89a3e HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-93ebb5e98371e972b3af074865c89a3e&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-dd9bc8b8687a62dae901ced4752edee8?trace_id=tr-dd9bc8b8687a62dae901ced4752edee8 HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-dd9bc8b8687a62dae901ced4752edee8&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-13895ec5d224067660d46dd28f126d70?trace_id=tr-13895ec5d224067660d46dd28f126d70 HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-13895ec5d224067660d46dd28f126d70&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-b48f82185c2ed2cb850646dfc2668f9b?trace_id=tr-b48f82185c2ed2cb850646dfc2668f9b HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-b48f82185c2ed2cb850646dfc2668f9b&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/tr-c2a06e608f685c63ed98c39ff73f2608?trace_id=tr-c2a06e608f685c63ed98c39ff73f2608 HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/3.0/mlflow/traces/get?trace_id=tr-c2a06e608f685c63ed98c39ff73f2608&allow_partial=False HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "POST /api/2.0/mlflow/runs/log-batch HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "GET /api/2.0/mlflow/runs/get?run_uuid=6c486501c14d4da3bf09c2f419569ca9&run_id=6c486501c14d4da3bf09c2f419569ca9 HTTP/1.1" 200 OK
+2026/12/31 12:49:59 INFO:     127.0.0.1:46060 - "POST /api/3.0/mlflow/traces/search HTTP/1.1" 200 OK
+2026/12/31 12:50:00 INFO:     127.0.0.1:46060 - "GET /api/2.0/mlflow/runs/get?run_uuid=6c486501c14d4da3bf09c2f419569ca9&run_id=6c486501c14d4da3bf09c2f419569ca9 HTTP/1.1" 200 OK
+2026/12/31 12:50:00 INFO:     127.0.0.1:46060 - "GET /api/2.0/mlflow/runs/get?run_uuid=6c486501c14d4da3bf09c2f419569ca9&run_id=6c486501c14d4da3bf09c2f419569ca9 HTTP/1.1" 200 OK
+2026/12/31 12:50:00 INFO:     127.0.0.1:46060 - "POST /api/2.0/mlflow/runs/update HTTP/1.1" 200 OK
